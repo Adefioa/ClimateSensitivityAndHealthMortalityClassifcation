@@ -1,0 +1,4 @@
+Feature,Significant_test_count,Statistical_significance_assessment,Effect_size,Correlation_strength,VIF,Multicollinearity_level,Feature_redundancy,Provisional_decision
+avg_temperature,0,No significant tests,Negligible,Negligible,16.4962,High,High redundancy concern,Retain for model-based evaluation
+max_temperature,0,No significant tests,Negligible,Negligible,12.3387,High,High redundancy concern,Retain for model-based evaluation
+min_temperature,0,No significant tests,Negligible,Negligible,2.8619,Low,Low redundancy concern,Retain for model-based evaluation
