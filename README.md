@@ -1,2 +1,2 @@
 # ClimateSensitivityAndHealthMortalityClassifcation
-This is the Capstone Project for Incubators Hub DSA 2.0 Group 50 Project
+An end-to-end machine learning project for predicting climate sensitivity using demographic, environmental, geographical and temporal features.
